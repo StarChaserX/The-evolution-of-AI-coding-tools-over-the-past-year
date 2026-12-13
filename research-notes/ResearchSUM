@@ -1,0 +1,26 @@
+- 48% of developers only trust AI outputs when they can independently verify them; only ~6.6% trust AI for critical decisions.
+- Usage is concentrated in familiar, verifiable tasks (67% writing code in familiar areas, 61% debugging/refactoring), whereas only 20% use AI to deploy, operate, or troubleshoot live production systems.
+- 79% say source attribution is important or very important when evaluating AI-generated answers.
+3. Veracode — 2026 GenAI Code Security Report (2026)
+----------------------------------------------------
+Source: https://www.veracode.com/blog/2026-genai-code-security-report-ai-risk/
+Main Takeaway:
+AI writes code that runs smoothly (near-100% syntax accuracy), but functional code is not automatically secure — and high-speed generation is straining human code review.
+Key Points:
+- Without explicit security guardrails, ~38%-44% of AI-generated code fails baseline security tests (average pass rate ~56%-62%).
+- Large language gap: Security pass rates are ~64% in Python, ~59.5% in C#, and ~57% in JavaScript, but drop to ~31% in Java.
+- Uneven vulnerability defense: Models handle standard patterns well — cryptographic algorithms (~87%) and SQL injection (~83%) — but struggle with context-heavy flaws like Cross-Site Scripting / XSS (~15%) and Log Injection (~12%).
+- Core risk: AI accelerates known security flaws at massive scale, making automated security testing (SAST/CI checks) and strict human review essential.
+4. Stanford Digital Economy Lab — Canaries in the Coal Mine? (August 2026 Update)
+---------------------------------------------------------------------------------
+Source: https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf
+Main Takeaway:
+Based on millions of U.S. payroll records (ADP), AI has not caused broad economy-wide unemployment, but entry-level software developers are the first group visibly squeezed.
+Key Points:
+- Employment for young workers (ages 22-25) in highly AI-exposed fields (such as software development) is 19% below less-exposed peers (widening from 15% in August 2025), while experienced developers show no comparable drop.
+- The contraction is driven primarily by slower entry-level hiring, not mass layoffs, and shows up in fewer jobs rather than lower wages.
+- Automation vs. augmentation: AI substitutes for codified, routine coding tasks typically assigned to juniors, while augmenting senior engineers' tacit knowledge (architecture, judgment, system design).
+- Long-term concern: Shrinking junior roles raises a major industry question — if companies stop hiring junior developers, where will future senior engineers come from?
+Summary Arc: How the 4 Sources Connect
+--------------------------------------
+AI coding agents rapidly took over early drafting (GitHub), developers rely on them daily only under strict human verification (Stack Overflow), high-speed output brings serious security and code-review risks (Veracode), and entry-level developer hiring is already feeling the squeeze (Stanford).
