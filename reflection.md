@@ -33,3 +33,29 @@ Weakness: Same as GPT, the lack of a reflection. Not possible as this comes afte
 **A5. Changes we would make**
 - Yes, we should aim for a more shorter video.
 - Nothing really. It only fell short on marking our reflection which it didn't realize it would be a part of.
+
+# Part B — AI Research Assistance Reflection
+
+**B1. How You Used AI During Research**
+
+Our group utilized ChatGPT for the research part of the project. We used ChatGPT to brainstorm ideas, summarizing our information from the research articles provided, explaining complicated concepts, and assist/help organize our research findings. We also used it to improve the wording/phrasing of certain sections and make our explanations easier to understand.
+
+**B2. What Worked Well**
+
+When utilizing ChatGPT, one of the most useful things ChatGPT did was assisting us to understand and while explaining the complicated information from our sources. Example: when researching the risks of AI-assisted coding, we explored how AI can generate code that works correctly but may still contain security vulnerabilities. ChatGPT helped explain this distinction and connect it to the larger issue of developers relying too heavily on AI-generated code.
+
+This helped us communicate our research more clearly and understand why working code does not necessarily mean secure code.
+
+**B3. What Did Not Work Well**
+
+Although ChatGPT was helpful, the answers that we were given were not always something we could immediately rely on. Sometimes its explanations were too general and lacked certain evidence needed for our project. We had to refer back to the original research articles, an example being the Veracode 2026 GenAI Code Security Report, to verify information and make sure our statements were as accurate as possible.
+
+We also had to make our own decisions about which information was relevant to our topic instead of accepting every suggestion ChatGPT provided. This taught us to acknowledge that AI can help explain information, but it should not replace actual research or fact-checking.
+
+**B4. Overall Reflection**
+
+Using AI made our research process more efficient because it helped us understand difficult topics, organize our ideas, and improve our explanations. However, we still needed to evaluate the information ourselves and make sure our conclusions were supported by reliable sources.
+
+If we were doing a similar project again, we would still use AI, but we would be more careful about verifying its responses against academic research and reputable publications.
+
+The most important thing this experience taught us is that AI should be treated as an assistance tool rather than an authority. It can make research and learning easier, but critical thinking, independent research, and human judgment are still necessary.
