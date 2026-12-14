@@ -7,7 +7,7 @@ This is a group Project of CEP covering the evolution of AI programming tools. W
 - Zidian (130198260)
 
 ## Youtube link to presentation
-(link)
+(https://youtu.be/34nhNx31cNg)
 
 ## Key findings
 - (to be updated)
