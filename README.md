@@ -3,7 +3,7 @@ This is a group Project of CEP covering the evolution of AI programming tools. W
 
 ## Group members
 - Matthew (141193250)
-- Jackie (student num)
+- Jackie (122345259)
 - Zidian (130198260)
 
 ## Youtube link to presentation
