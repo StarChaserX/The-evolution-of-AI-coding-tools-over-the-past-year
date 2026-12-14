@@ -10,7 +10,10 @@ This is a group Project of CEP covering the evolution of AI programming tools. W
 (https://youtu.be/34nhNx31cNg)
 
 ## Key findings
-- (to be updated)
+- Coding agents are contributing more changes. GitHub reported that agents opened about 18 million pull requests in March 2026 and 110 million in September. A pull request proposes a review change. These counts tell us how often agents proposed changes, not how many were accepted or correct. 
+- Trust depends on verification. In Stack Overflow’s 2026 survey, 48% of respondents said they trusted AI output only when they could independently verify it. For students, a useful test is whether you can explain the code and predict its behaviour on an unfamiliar input. 
+- Code can run and still be unsafe. In Veracode’s tests without explicit security safeguards, roughly 38–44% of generated solutions failed baseline security checks. That range describes the tested tasks and models. It does not give the probability that any particular program is unsafe. 
+- Junior developers need opportunities to practice. Stanford researchers found weaker employment outcomes for U.S. workers aged 22–25 in occupations highly exposed to AI. The findings raise a question about how beginners will gain experience if employers automate routine tasks. The study alone cannot tell us how many programming jobs coding agents displaced. 
 
 ## Final discussion question
 As AI coding agents take over routine coding and entry-level roles shrink, how should computer science students and tech companies train the next generation of senior engineers?
