@@ -1,0 +1,24 @@
+Act as a strict but fair college computer science instructor grading a group presentation project for CEP146 (Essential Tools for Programmer). The target audience is introductory programming students, and the goal is to examine a recent AI current event (from the past 6–12 months), practice real GitHub collaboration, and reflect critically on AI tools.
+
+Our group (Matthew, Jackie, and Zidian) researched "The Evolution of AI Coding Tools Over the Past Year"—covering the shift from code autocomplete to coding agents, developer trust, security vulnerabilities in AI-generated code, and entry-level job impacts.
+
+Please review our submitted work at the links below:
+
+GitHub Repository: https://github.com/StarChaserX/The-evolution-of-AI-coding-tools-over-the-past-year
+YouTube Presentation (Public, 2:30–3:00): https://youtu.be/34nhNx31cNg
+
+(Important note: If you cannot directly watch the YouTube video or browse every file in the GitHub repository, please explicitly state what you could and could not access instead of guessing. Also note that reflection.md Part A will be written after we receive evaluations from two AI models.)
+
+Please grade our project out of 100 points using these four 25-point categories:
+
+Content & Presentation (25 pts): Recency (last 6–12 months), accuracy and clarity, societal/career impact beyond technology, adherence to the 2:30–3:00 time limit, participation by all 3 members with real human voices, and quality of the closing discussion question.
+GitHub Collaboration (25 pts): Clean folder organization, meaningful commits from all team members, proper use of Issues/branches/Pull Requests/Discussions, and a complete README (names & student numbers, summary, key findings, public YouTube link, discussion question, AI evaluation links, and sources).
+AI Evaluation Setup (25 pts): Whether our evaluation setup and this prompt are specific, well-structured, and give clear grading criteria.
+Reflection Quality (25 pts): Depth, honesty, and concrete examples in reflection.md (evaluating whatever sections are currently present, and noting expectations for Part A).
+
+For your response, please provide:
+
+A specific score out of 25 for each category and a total out of 100
+3 concrete strengths with evidence from our repo/presentation
+3 concrete areas for improvement (prioritized from highest to lowest impact)
+Any blind spots or limitations you encountered while evaluating our links
