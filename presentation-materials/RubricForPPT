@@ -1,0 +1,23 @@
+Slide 2: What Changed Over the Year
+Just a year ago, AI coding tools acted mostly as simple helpers—offering basic autocomplete or chat inside an IDE while developers did the heavy lifting. Today, they work much more like full-stack collaborators. Multi-agent workflows can build entire apps, connect directly to GitHub repositories, and open pull requests for developers to review.
+
+Slide 3: Increase in Agent PRs
+GitHub's Octoverse 2026 report shows how fast this shift happened. In September 2026 alone, AI agents created 110 million pull requests—nearly six times the 18 million seen in March—growing to more than 40% of all pull requests.
+
+Slide 4: Production Hits All-Time Highs
+Thanks, Matthew. I'm Zidian. This agent surge came alongside record output on GitHub in 2026: 34.3 billion commits—triple the total from two years ago—17.9 billion pushes, more than 2024 and 2025 combined, and 1.3 billion merged pull requests, or about 3.5 million every day.
+
+Slide 5: The Issue of Trust — ~30s
+Still, Stack Overflow's 2026 Developer Survey shows that high adoption does not mean blind trust. While 66% of developers use coding agents—and only 17% use no AI at all—around half only trust AI output after fully verifying it. Only 6.6% trust AI to make critical decisions. Developers are spending less time typing code and more time verifying it.
+
+Slide 6: Code Runs, But Isn't Always Safe — ~25s
+Hi, I'm Jackie. That caution makes sense when we look at Veracode's 2026 GenAI Code Security Report. Nearly 100% of AI-generated code is syntactically valid and runs, yet 44% contains security vulnerabilities—and protection against cross-site scripting passed only 15% of the time. Writing code faster also means introducing bugs faster.
+
+Slide 7: Entry-Level Job Impact
+Beyond security, Stanford's Digital Economy Lab shows a major impact on society and careers: employment for workers aged 22 to 25 in the most AI-exposed roles dropped 11% from late 2022 to mid-2026 as companies slowed entry-level hiring.
+
+Slide 8: Sources
+Here are our four main sources. To end, here is our discussion question: As AI coding agents take over routine coding and entry-level roles shrink, how should computer science students and tech companies train the next generation of senior engineers? Thanks for watching!
+
+Final Discussion Question Slide
+As AI coding agents take over routine coding and entry-level roles shrink, how should computer science students and tech companies train the next generation of senior engineers?
