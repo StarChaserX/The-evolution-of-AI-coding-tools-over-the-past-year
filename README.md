@@ -13,7 +13,7 @@ This is a group Project of CEP covering the evolution of AI programming tools. W
 - (to be updated)
 
 ## Final discussion question
-(to be updated)
+As AI coding agents take over routine coding and entry-level roles shrink, how should computer science students and tech companies train the next generation of senior engineers?
 
 ## Sources
 https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/
