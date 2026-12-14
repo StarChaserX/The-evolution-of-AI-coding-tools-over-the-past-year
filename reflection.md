@@ -36,6 +36,51 @@ Weakness: Same as GPT, the lack of a reflection. Not possible as this comes afte
 - Yes, we should aim for a more shorter video.
 - Nothing really. It only fell short on marking our reflection which it didn't realize it would be a part of.
 
+### A6. Additional ChatGPT Re-evaluation
+
+After making improvements to our project, we asked ChatGPT
+to evaluate our submission again using the same grading criteria.
+
+| Category | Score |
+|---|---:|
+| Content & Presentation | 19/25 |
+| GitHub Collaboration | 22/25 |
+| AI Evaluation Setup | 24/25 |
+| Reflection Quality | 19/25 |
+| Overall | 84/100 |
+
+The updated evaluation recognized improvements in our README,
+research findings, GitHub contributions, and completed reflection.
+However, it still identified problems with our presentation
+duration, missing AI evaluation links in the README, and the
+depth of our comparison between the two AI models.
+
+One interesting observation was that different AI evaluations
+produced different scores, even when using similar grading
+criteria. Some of these differences resulted from changes to
+our project, while others resulted from differences in what
+each AI model could access and verify.
+
+For example, Claude used audio levels and recording segments
+to assess group participation, while the original ChatGPT
+evaluation could not reliably verify individual speakers.
+The additional ChatGPT evaluation was able to listen to
+samples of the presentation and identify three distinct
+speaking voices.
+
+We also used ChatGPT to help improve our README and revised
+our key findings to explain the limitations of the research
+statistics more accurately.
+
+This experience showed us that AI evaluations can be useful
+for identifying weaknesses and improving our work. However,
+AI-generated scores can vary depending on the available
+evidence and how each model interprets the grading criteria.
+We should review the reasoning behind the feedback instead
+of accepting a numerical score without questioning it.
+
+
+
 # Part B — AI Research Assistance Reflection
 
 **B1. How You Used AI During Research**
